@@ -1,4 +1,18 @@
-# golangci-lint: generated_at=2026-11-10T10:18:22Z
+# golangci-lint: generated_at=2026-12-10T04:05:34Z
+internal/audit/audit.go:46:10: audit.Logger is missing field mu (exhaustruct_v5)	# golangci-lint:first_added=2026-11-08T23:08:30Z last_seen=2026-12-10T04:05:34Z
+internal/daemon/server.go:738:11: reviewpb.ReviewResponse is missing fields Model, Issues (exhaustruct_v5)	# golangci-lint:first_added=2026-12-10T04:05:34Z last_seen=2026-12-10T04:05:34Z
+internal/daemon/server.go:846:16: audit.Entry is missing fields Timestamp, Model, DiffHash, LatencyMS, Verdict, IssueCount (exhaustruct_v5)	# golangci-lint:first_added=2026-11-08T23:08:30Z last_seen=2026-12-10T04:05:34Z
+internal/daemon/server.go:74:10: daemon.Server is missing field UnimplementedLMReviewDServer (exhaustruct_v5)	# golangci-lint:first_added=2026-11-08T23:08:30Z last_seen=2026-12-10T04:05:34Z
+internal/daemon/server.go:759:15: audit.Entry is missing fields Timestamp, DiffHash (exhaustruct_v5)	# golangci-lint:first_added=2026-11-08T23:08:30Z last_seen=2026-12-10T04:05:34Z
+internal/daemon/server.go:800:15: audit.Entry is missing fields Timestamp, DiffHash, Verdict, IssueCount (exhaustruct_v5)	# golangci-lint:first_added=2026-11-08T23:08:30Z last_seen=2026-12-10T04:05:34Z
+internal/daemon/server.go:812:14: audit.Entry is missing field Timestamp (exhaustruct_v5)	# golangci-lint:first_added=2026-11-08T23:08:30Z last_seen=2026-12-10T04:05:34Z
+internal/daemon/server.go:866:13: review.Result is missing fields Issues, Stats, Highlights, TechDebt, LatencyMs (exhaustruct_v5)	# golangci-lint:first_added=2026-11-08T23:08:30Z last_seen=2026-12-10T04:05:34Z
+internal/daemon/server.go:904:17: review.Stats is missing fields Errors, Warnings, Infos (exhaustruct_v5)	# golangci-lint:first_added=2026-11-08T23:08:30Z last_seen=2026-12-10T04:05:34Z
+internal/daemon/server.go:946:11: reviewpb.ReviewResponse is missing field Issues (exhaustruct_v5)	# golangci-lint:first_added=2026-12-10T04:05:34Z last_seen=2026-12-10T04:05:34Z
+internal/review/chunked.go:153:13: review.Result is missing fields Stats, LatencyMs (exhaustruct_v5)	# golangci-lint:first_added=2026-11-08T23:08:30Z last_seen=2026-12-10T04:05:34Z
+internal/review/reviewer.go:48:11: review.Result is missing fields Issues, Stats, Highlights, TechDebt, LatencyMs (exhaustruct_v5)	# golangci-lint:first_added=2026-11-08T23:08:30Z last_seen=2026-12-10T04:05:34Z
+internal/updateopts/options.go:28:9: selfupdate.Options is missing field RequiredAssets (exhaustruct_v5)	# golangci-lint:first_added=2026-12-10T04:05:34Z last_seen=2026-12-10T04:05:34Z
+internal/updateopts/options.go:29:11: selfupdate.Config is missing fields Interval, SignerWorkflowURI, APIBaseURL, APIBaseURLEnv, AuthToken, ValidateEnv, MaxDownloadBytes, MaxBinaryBytes, CurrentDirty (exhaustruct_v5)	# golangci-lint:first_added=2026-12-10T04:05:34Z last_seen=2026-12-10T04:05:34Z
 cmd/lm-review/init.go:94:3: return with no blank line before (nlreturn)	# golangci-lint:first_added=2026-11-08T23:08:57Z last_seen=2026-11-10T10:18:22Z
 cmd/lm-review/init.go:94:10: do not define dynamic errors, use wrapped static errors instead: "fmt.Errorf(\"no models found at %s, load a model first\", backend.URL)" (err113)	# golangci-lint:first_added=2026-11-08T23:08:57Z last_seen=2026-11-10T10:18:22Z
 cmd/lm-review/main.go:116:13: string `deep` has 3 occurrences, make it a constant (goconst)	# golangci-lint:first_added=2026-11-08T23:08:57Z last_seen=2026-11-10T10:18:22Z
@@ -29,7 +43,6 @@ internal/analyzer/semgrep.go:85:3: return with no blank line before (nlreturn)	#
 internal/analyzer/semgrep.go:74:16: do not define dynamic errors, use wrapped static errors instead: "fmt.Errorf(\"semgrep: %s\", string(exitErr.Stderr))" (err113)	# golangci-lint:first_added=2026-11-08T23:08:57Z last_seen=2026-11-10T10:18:22Z
 internal/analyzer/staticcheck.go:11:49: string `staticcheck` has 3 occurrences, make it a constant (goconst)	# golangci-lint:first_added=2026-11-08T23:08:57Z last_seen=2026-11-10T10:18:22Z
 internal/analyzer/vet.go:27:41: string `vet` has 19 occurrences, make it a constant (goconst)	# golangci-lint:first_added=2026-11-08T23:08:57Z last_seen=2026-11-10T10:18:22Z
-internal/audit/audit.go:46:10: audit.Logger is missing field mu (exhaustruct_v5)	# golangci-lint:first_added=2026-11-08T23:08:30Z last_seen=2026-11-10T10:18:22Z
 internal/audit/audit.go:67:9: error returned from external package is unwrapped: sig: func (*os.File).Close() error (wrapcheck)	# golangci-lint:first_added=2026-05-05T00:25:42Z last_seen=2026-11-10T10:18:22Z
 internal/claude/client.go:11:1: godoc line is too long (80 > 77) (godoclint)	# golangci-lint:first_added=2026-05-05T00:25:42Z last_seen=2026-11-10T10:18:22Z
 internal/claude/client.go:16:1: godoc line is too long (84 > 77) (godoclint)	# golangci-lint:first_added=2026-05-05T00:25:42Z last_seen=2026-11-10T10:18:22Z
@@ -83,26 +96,19 @@ internal/daemon/server.go:234:11: do not define dynamic errors, use wrapped stat
 internal/daemon/server.go:258:58: Magic number: 256, in <argument> detected (mnd)	# golangci-lint:first_added=2026-11-08T23:08:57Z last_seen=2026-11-10T10:18:22Z
 internal/daemon/server.go:266:31: Magic number: 1024, in <argument> detected (mnd)	# golangci-lint:first_added=2026-11-08T23:08:57Z last_seen=2026-11-10T10:18:22Z
 internal/daemon/server.go:71:3: return with no blank line before (nlreturn)	# golangci-lint:first_added=2026-11-08T23:08:57Z last_seen=2026-11-10T10:18:22Z
-internal/daemon/server.go:846:16: audit.Entry is missing fields Timestamp, Model, DiffHash, LatencyMS, Verdict, IssueCount (exhaustruct_v5)	# golangci-lint:first_added=2026-11-08T23:08:30Z last_seen=2026-11-10T10:18:22Z
 internal/daemon/server.go:598:15: do not define dynamic errors, use wrapped static errors instead: "fmt.Errorf(\"path is required\")" (err113)	# golangci-lint:first_added=2026-11-08T23:08:57Z last_seen=2026-11-10T10:18:22Z
 internal/daemon/server.go:638:15: do not define dynamic errors, use wrapped static errors instead: "fmt.Errorf(\"unknown review mode: %s\", mode.String())" (err113)	# golangci-lint:first_added=2026-11-08T23:08:57Z last_seen=2026-11-10T10:18:22Z
 internal/daemon/server.go:68:29: net.Listen must not be called. use (*net.ListenConfig).Listen (noctx)	# golangci-lint:first_added=2026-05-05T00:25:42Z last_seen=2026-11-10T10:18:22Z
-internal/daemon/server.go:74:10: daemon.Server is missing field UnimplementedLMReviewDServer (exhaustruct_v5)	# golangci-lint:first_added=2026-11-08T23:08:30Z last_seen=2026-11-10T10:18:22Z
 internal/daemon/server.go:844:58: avoid direct access to proto field req.Path, use req.GetPath() instead (protogetter)	# golangci-lint:first_added=2026-05-05T00:25:42Z last_seen=2026-11-10T10:18:22Z
 internal/daemon/server.go:855:19: avoid direct access to proto field req.Files, use req.GetFiles() instead (protogetter)	# golangci-lint:first_added=2026-05-05T00:25:42Z last_seen=2026-11-10T10:18:22Z
 internal/daemon/server.go:757:6: avoid direct access to proto field req.Synthesize, use req.GetSynthesize() instead (protogetter)	# golangci-lint:first_added=2026-05-05T00:25:42Z last_seen=2026-11-10T10:18:22Z
-internal/daemon/server.go:759:15: audit.Entry is missing fields Timestamp, DiffHash (exhaustruct_v5)	# golangci-lint:first_added=2026-11-08T23:08:30Z last_seen=2026-11-10T10:18:22Z
 internal/daemon/server.go:760:16: string `static` has 7 occurrences, make it a constant (goconst)	# golangci-lint:first_added=2026-11-08T23:08:57Z last_seen=2026-11-10T10:18:22Z
 internal/daemon/server.go:771:11: avoid direct access to proto field req.Depth, use req.GetDepth() instead (protogetter)	# golangci-lint:first_added=2026-05-05T00:25:42Z last_seen=2026-11-10T10:18:22Z
 internal/daemon/server.go:788:48: avoid direct access to proto field req.Model, use req.GetModel() instead (protogetter)	# golangci-lint:first_added=2026-05-05T00:25:42Z last_seen=2026-11-10T10:18:22Z
-internal/daemon/server.go:800:15: audit.Entry is missing fields Timestamp, DiffHash, Verdict, IssueCount (exhaustruct_v5)	# golangci-lint:first_added=2026-11-08T23:08:30Z last_seen=2026-11-10T10:18:22Z
-internal/daemon/server.go:812:14: audit.Entry is missing field Timestamp (exhaustruct_v5)	# golangci-lint:first_added=2026-11-08T23:08:30Z last_seen=2026-11-10T10:18:22Z
 internal/daemon/server.go:81:9: error returned from external package is unwrapped: sig: func (*google.golang.org/grpc.Server).Serve(lis net.Listener) error (wrapcheck)	# golangci-lint:first_added=2026-05-05T00:25:42Z last_seen=2026-11-10T10:18:22Z
 internal/daemon/server.go:831:55: avoid direct access to proto field req.DisabledSources, use req.GetDisabledSources() instead (protogetter)	# golangci-lint:first_added=2026-05-05T00:25:42Z last_seen=2026-11-10T10:18:22Z
 internal/daemon/server.go:835:53: avoid direct access to proto field req.EnabledChecks, use req.GetEnabledChecks() instead (protogetter)	# golangci-lint:first_added=2026-05-05T00:25:42Z last_seen=2026-11-10T10:18:22Z
-internal/daemon/server.go:866:13: review.Result is missing fields Issues, Stats, Highlights, TechDebt, LatencyMs (exhaustruct_v5)	# golangci-lint:first_added=2026-11-08T23:08:30Z last_seen=2026-11-10T10:18:22Z
 internal/daemon/server.go:885:3: missing cases in switch of type analyzer.Severity: analyzer.SeverityInfo (exhaustive)	# golangci-lint:first_added=2026-05-05T00:25:42Z last_seen=2026-11-10T10:18:22Z
-internal/daemon/server.go:904:17: review.Stats is missing fields Errors, Warnings, Infos (exhaustruct_v5)	# golangci-lint:first_added=2026-11-08T23:08:30Z last_seen=2026-11-10T10:18:22Z
 internal/daemon/server.go:922:10: error returned from external package is unwrapped: sig: func goodkind.io/lm-review/internal/gitutil.RepoSnapshot(repoRoot string, maxBytes int) (string, error) (wrapcheck)	# golangci-lint:first_added=2026-05-05T00:25:42Z last_seen=2026-11-10T10:18:22Z
 internal/daemon/server.go:925:9: error returned from external package is unwrapped: sig: func goodkind.io/lm-review/internal/gitutil.FilesSnapshot(repoRoot string, files []string, maxBytes int) (string, error) (wrapcheck)	# golangci-lint:first_added=2026-05-05T00:25:42Z last_seen=2026-11-10T10:18:22Z
 internal/daemon/server.go:959:22: G115: integer overflow conversion int -> int32 (gosec)	# golangci-lint:first_added=2026-05-05T00:25:42Z last_seen=2026-11-10T10:18:22Z
@@ -224,7 +230,6 @@ internal/review/chunked.go:137:53: string `info` has 8 occurrences, make it a co
 internal/review/chunked.go:137:61: Magic number: 2, in <assign> detected (mnd)	# golangci-lint:first_added=2026-11-08T23:08:57Z last_seen=2026-11-10T10:18:22Z
 internal/review/chunked.go:140:8: parameter name 'i' is too short for the scope of its usage (varnamelen)	# golangci-lint:first_added=2026-11-08T23:08:57Z last_seen=2026-11-10T10:18:22Z
 internal/review/chunked.go:140:8: parameter name 'j' is too short for the scope of its usage (varnamelen)	# golangci-lint:first_added=2026-11-08T23:08:57Z last_seen=2026-11-10T10:18:22Z
-internal/review/chunked.go:153:13: review.Result is missing fields Stats, LatencyMs (exhaustruct_v5)	# golangci-lint:first_added=2026-11-08T23:08:30Z last_seen=2026-11-10T10:18:22Z
 internal/review/chunked.go:299:4: continue with no blank line before (nlreturn)	# golangci-lint:first_added=2026-11-08T23:08:57Z last_seen=2026-11-10T10:18:22Z
 internal/review/chunked.go:325:4: break with no blank line before (nlreturn)	# golangci-lint:first_added=2026-11-08T23:08:57Z last_seen=2026-11-10T10:18:22Z
 internal/review/chunked.go:380:2: missing cases in switch of type review.Verdict: review.VerdictPass, review.VerdictSkip (exhaustive)	# golangci-lint:first_added=2026-05-05T00:25:42Z last_seen=2026-11-10T10:18:22Z
@@ -265,7 +270,6 @@ internal/review/result.go:676:6: variable name 'i' is too short for the scope of
 internal/review/result.go:685:7: variable name 'j' is too short for the scope of its usage (varnamelen)	# golangci-lint:first_added=2026-11-08T23:08:57Z last_seen=2026-11-10T10:18:22Z
 internal/review/result.go:686:4: variable name 'ch' is too short for the scope of its usage (varnamelen)	# golangci-lint:first_added=2026-11-08T23:08:57Z last_seen=2026-11-10T10:18:22Z
 internal/review/result.go:699:5: continue with no blank line before (nlreturn)	# golangci-lint:first_added=2026-11-08T23:08:57Z last_seen=2026-11-10T10:18:22Z
-internal/review/reviewer.go:48:11: review.Result is missing fields Issues, Stats, Highlights, TechDebt, LatencyMs (exhaustruct_v5)	# golangci-lint:first_added=2026-11-08T23:08:30Z last_seen=2026-11-10T10:18:22Z
 internal/review/verify.go:103:36: Magic number: 2, in <argument> detected (mnd)	# golangci-lint:first_added=2026-11-08T23:08:57Z last_seen=2026-11-10T10:18:22Z
 internal/review/verify.go:104:20: Magic number: 2, in <condition> detected (mnd)	# golangci-lint:first_added=2026-11-08T23:08:57Z last_seen=2026-11-10T10:18:22Z
 internal/review/verify.go:38:6: variable name 'sb' is too short for the scope of its usage (varnamelen)	# golangci-lint:first_added=2026-11-08T23:08:57Z last_seen=2026-11-10T10:18:22Z
