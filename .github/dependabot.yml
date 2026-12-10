@@ -4,13 +4,12 @@ updates:
     directory: /
     schedule:
       interval: cron
-      cronjob: 0 6 * * *
+      cronjob: "0 6 * * *"
       timezone: America/Los_Angeles
     groups:
-      go-minor-patch:
-        update-types:
-          - minor
-          - patch
+      go-modules:
+        patterns:
+          - "*"
     open-pull-requests-limit: 5
     reviewers:
       - agoodkind
@@ -18,7 +17,7 @@ updates:
     directory: /
     schedule:
       interval: cron
-      cronjob: 0 6 * * *
+      cronjob: "0 6 * * *"
       timezone: America/Los_Angeles
     groups:
       actions:
