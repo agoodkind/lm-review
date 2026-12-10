@@ -889,6 +889,7 @@ func rawStaticResult(findings []analyzer.Finding, errs []error) *review.Result {
 			if result.Verdict == review.VerdictPass {
 				result.Verdict = review.VerdictWarn
 			}
+		case analyzer.SeverityInfo:
 		}
 	}
 
