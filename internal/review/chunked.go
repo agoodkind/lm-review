@@ -382,9 +382,11 @@ func verdictWeight(v Verdict) int {
 		return 2
 	case VerdictWarn:
 		return 1
-	default:
+	case VerdictPass, VerdictSkip:
 		return 0
 	}
+
+	return 0
 }
 
 func deduplicateIssues(issues []Issue) []Issue {

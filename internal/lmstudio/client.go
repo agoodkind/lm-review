@@ -1,4 +1,4 @@
-// Package lmstudio wraps the official openai-go/v3 SDK pointed at an OpenAI-compatible endpoint.
+// Package lmstudio wraps the official openai-go/v4 SDK pointed at an OpenAI-compatible endpoint.
 package lmstudio
 
 import (
@@ -15,10 +15,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/openai/openai-go/v3"
-	"github.com/openai/openai-go/v3/option"
-	"github.com/openai/openai-go/v3/packages/param"
-	"github.com/openai/openai-go/v3/shared"
+	"github.com/openai/openai-go/v4"
+	"github.com/openai/openai-go/v4/option"
+	"github.com/openai/openai-go/v4/packages/param"
+	"github.com/openai/openai-go/v4/shared"
 
 	"goodkind.io/gklog"
 	"goodkind.io/lm-review/internal/clock"
@@ -34,7 +34,7 @@ const (
 	repThreshold = 4
 )
 
-// Client wraps openai-go/v3 configured for the selected OpenAI-compatible API.
+// Client wraps openai-go/v4 configured for the selected OpenAI-compatible API.
 type Client struct {
 	inner          openai.Client
 	baseURL        string
@@ -87,6 +87,7 @@ func New(
 		option.WithBaseURL(baseURL+"/v1"),
 		option.WithAPIKey(token),
 		option.WithHTTPClient(&http.Client{}),
+		option.WithUnsafeAllowHTTP(),
 	)
 
 	return &Client{
