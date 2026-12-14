@@ -15,7 +15,7 @@ require (
 	golang.org/x/tools v0.54.0
 	goodkind.io/gklog v0.5.0
 	goodkind.io/go-makefile v0.1.1
-	google.golang.org/grpc v1.85.1
+	google.golang.org/grpc v1.86.0
 	google.golang.org/protobuf v1.36.12
 	honnef.co/go/tools v0.8.2
 )
