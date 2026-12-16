@@ -371,8 +371,8 @@ golang.org/x/tools/go/expect v0.1.1-deprecated h1:jpBZDwmgPhXsKZC6WhL20P4b/wmnps
 golang.org/x/tools/go/expect v0.1.1-deprecated/go.mod h1:eihoPOH+FgIqa3FpoTwguz/bVUSGBlGQU67vpBeOrBY=
 gonum.org/v1/gonum v0.17.0 h1:VbpOemQlsSMrYmn7T2OUvQ4dqxQXU+ouZFQsZOx50z4=
 gonum.org/v1/gonum v0.17.0/go.mod h1:El3tOrEuMpv2UdMrbNlKEh9vd86bmQ6vqIcDwxEOc1E=
-goodkind.io/gklog v0.5.0 h1:6dDozYnDVDY+clb96nUcPFVFT+xzX8s5hLjg0X1uZ5U=
-goodkind.io/gklog v0.5.0/go.mod h1:y6Vpr0EYp5/8gDJfD3V94t/zQG7oe25q7ZKP1+KB0Mk=
+goodkind.io/gklog v0.5.1 h1:p3mHC5lSXyH6oGEFhvTqbya8fBEMaSafowgXN3PnNTk=
+goodkind.io/gklog v0.5.1/go.mod h1:ZOhFpBe5xkxnfhwZJPlybM6UkbVpHI3byxOaNC4gS9Y=
 goodkind.io/go-makefile v0.1.1 h1:Q4oQIvSjobNCxqyTa1z0dKwkVXC2gm+vd8MUmubsSiM=
 goodkind.io/go-makefile v0.1.1/go.mod h1:YS4arzqT6Kmfci5Pfp0a/DIHXfDqsOS9yf8rH8sMT2M=
 google.golang.org/api v0.317.0 h1:FAf4nkScNr1Zz2ng17GJFT5Cv+eJCy03T2xGcn0PJ4g=
