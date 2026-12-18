@@ -7,13 +7,13 @@ toolchain go1.27.5
 require (
 	github.com/BurntSushi/toml v1.6.0
 	github.com/mark3labs/mcp-go/v2 v2.0.0
-	github.com/openai/openai-go/v4 v4.7.0
+	github.com/openai/openai-go/v4 v4.8.0
 	github.com/santhosh-tekuri/jsonschema/v6 v6.0.3
 	github.com/spf13/cobra v1.10.2
 	golang.org/x/sync v0.25.0
 	golang.org/x/sys v0.51.0
 	golang.org/x/tools v0.54.0
-	goodkind.io/gklog v0.5.0
+	goodkind.io/gklog v0.5.1
 	goodkind.io/go-makefile v0.1.1
 	google.golang.org/grpc v1.86.0
 	google.golang.org/protobuf v1.36.12
